@@ -1,0 +1,1 @@
+The [twkn.org](http://twkn.org) website **must be** a one-responsive landing page, offering a general comprehension of the startup purpose: to deliver a **comprehensive all-in-one platform for startups**.
